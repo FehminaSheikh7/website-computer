@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Course – Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+
+    <!-- Header -->
+    <header>
+        <div class="brand">
+            <div class="logo">FS</div>
+            <div>
+                <h1>Skills Nest  Computer Courses</h1>
+                <div class="small">Practical, hands-on, beginner → pro</div>
+            </div>
+        </div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#syllabus">Syllabus</a>
+            <a href="#pricing">Pricing</a>
+            <button class="btn" id="openEnroll">Enroll Now</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-left">
+            <div class="kicker">New Batch — Starts Soon</div>
+            <h2>
+                Complete Computer Course for Beginners<br>
+                <span style="color:var(--accent2)">Learn Office, Web, and Basic Networking</span>
+            </h2>
+            <p>
+                4 weeks — practical labs — certificate on completion. No prior experience required.
+                Learn at your pace with clear videos and weekly live Q&A.
+            </p>
+
+            <div class="features">
+                <div class="feature">📺 30+ Video Lessons</div>
+                <div class="feature">🧑‍🏫 Live Q&A</div>
+                <div class="feature">💼 Job-ready Projects</div>
+            </div>
+
+            <div class="cta-row">
+                <button class="btn" id="openEnroll2">Get Started</button>
+                <button class="outline" id="downloadSyllabus">Download Syllabus</button>
+            </div>
+        </div>
+
+        <aside class="hero-right">
+            <p class="card-title">Next batch</p>
+            <p class="price">Oct 20, 2025 · Limited seats</p>
+
+            <div class="enroll">
+                <button class="btn" id="quickEnroll">Quick Enroll</button>
+                <button class="outline" id="contactBtn">Contact</button>
+            </div>
+
+            <hr style="margin:16px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+            <p class="small">Course length: <strong>4 weeks</strong> · Effort: <strong>4–6 hours/week</strong></p>
+        </aside>
+    </section>
+
+    <!-- Syllabus Section -->
+    <section id="syllabus" class="grid">
+        <div class="card">
+            <h3>What you'll learn</h3>
+
+            <div class="module">
+                <div class="dot">1</div>
+                <div>
+                    <h4>Computer Basics & Windows</h4>
+                    <p>OS basics, file management, settings, productivity tips.</p>
+                </div>
+            </div>
+
+            <div class="module">
+                <div class="dot">2</div>
+                <div>
+                    <h4>MS Office (Word, Excel, PowerPoint)</h4>
+                    <p>Practical document creation, formulas, and presentations.</p>
+                </div>
+            </div>
+
+            <div class="module">
+                <div class="dot">3</div>
+                <div>
+                    <h4>Intro to Web Development</h4>
+                    <p>HTML, CSS basics, and a small project: a personal page.</p>
+                </div>
+            </div>
+
+            <div class="module">
+                <div class="dot">4</div>
+                <div>
+                    <h4>Basic Networking & Security</h4>
+                    <p>Home-network setup, strong passwords, basic troubleshooting.</p>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="card" id="pricing">
+                <h3>Pricing & Packages</h3>
+                <p class="small">Pick the plan that fits you.</p>
+                <ul style="color:var(--muted);padding-left:18px">
+                    <li>Basic — PKR 3,500 (Recordings + Certificate)</li>
+                    <li>Standard — PKR 5,000 (Recordings + Live Q&A)</li>
+                    <li>Pro — PKR 7,500 (1:1 mentoring + Projects)</li>
+                </ul>
+                <button class="btn" id="choosePlan">Choose Plan</button>
+            </div>
+
+            <div class="card" style="margin-top:12px">
+                <h3>Student Testimonials</h3>
+                <div class="testimonials">
+                    <div class="t-card">
+                        <strong>Ali R.</strong>
+                        <p>"Course helped me get an office job — practical and clear."</p>
+                    </div>
+                    <div class="t-card">
+                        <strong>Sana K.</strong>
+                        <p>"Loved the projects — I built my resume website in week 3."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div>© 2025 FS Skills Nest Computer Courses</div>
+        <div>Contact: <a href="mailto:info@example.com" style="color:var(--accent);text-decoration:none">info@example.com</a></div>
+    </footer>
+
+</div>
+
+<!-- Modal Section -->
+<div class="modal-backdrop" id="modal">
+    <div class="modal">
+        <h3>Enroll — Quick Form</h3>
+        <p class="small">Fill details and we'll contact you.</p>
+        <form id="enrollForm">
+            <label for="name">Full name</label>
+            <input type="text" id="name" placeholder="Your name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+
+            <label for="plan">Choose plan</label>
+            <select id="plan">
+                <option>Basic — PKR 3,500</option>
+                <option>Standard — PKR 5,000</option>
+                <option>Pro — PKR 7,500</option>
+            </select>
+
+            <div style="display:flex;gap:10px;margin-top:12px">
+                <button class="btn" type="submit">Submit</button>
+                <button class="outline" type="button" id="closeModal">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
