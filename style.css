@@ -254,3 +254,49 @@ select{
 @media (max-width:1100px){
   .wrap{ width:90%; }
 }
+@media (max-width: 768px) {
+  .wrap {
+    width: 95%;
+    padding: 0 15px;
+  }
+
+  header, nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-right {
+    width: 100%;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials {
+    flex-direction: column;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
+
+/* 📱 Small Mobile Fix (Below 480px) */
+@media (max-width: 480px) {
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .btn, .outline {
+    width: 100%;
+    text-align: center;
+  }
+}
