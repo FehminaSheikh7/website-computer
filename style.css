@@ -144,10 +144,11 @@ nav a{
   font-weight:700;
   margin:0;
 }
-.enroll{
-  margin-top:12px;
-  display:flex;
-  gap:10px;
+.enroll {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
 }
 
 /* Syllabus Grid */
@@ -285,6 +286,19 @@ select{
   footer {
     flex-direction: column;
     gap: 10px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .enroll {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .enroll .btn,
+  .enroll .outline {
+    width: 100%;
     text-align: center;
   }
 }
